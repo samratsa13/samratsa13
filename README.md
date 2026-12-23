@@ -1,66 +1,53 @@
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0ea5e9,100:6366f1&height=190&section=header&text=Samrat%20Adhikari&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Full-Stack%20Web%20Developer%20%7C%20Graphic%20%26%20UI%20Designer&descAlignY=58&descAlign=50" width="100%" />
+  <!-- Animated Neon Wave Header -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:0ea5e9,70:6366f1,100:a855f7&height=210&section=header&text=Samrat%20Adhikari&fontSize=46&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Full-Stack%20Developer%20%E2%9C%A6%20UI%2FUX%20%26%20Graphic%20Designer&descAlignY=58&descAlign=50" width="100%" />
 
+  <!-- Terminal-Style Animated Typing Hero -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1100&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+responsive+web+apps+from+Bharatpur%2C+Nepal;PHP+%2B+MySQL+%2B+JavaScript+%2B+UI%2FUX+Craft;Creator+of+Trip_Nest%2C+Adventure-Nepal+%26+Sasto-Deal;Code.+Learn.+Repeat.+%F0%9F%92%BB" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&height=45&lines=%3E_+Initializing+samratsa13.dev...;%3E_+Full-Stack+Web+Developer+%7C+Bharatpur%2C+Nepal;%3E_+Building+Web+Apps+with+PHP%2C+JS%2C+Node+%26+SQL;%3E_+Blending+Clean+Code+with+Graphic+%26+UI+Design;%3E_+Code.+Design.+Ship.+Repeat.+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
 
   <br/>
 
-  <a href="https://samrat-adhikari.com.np/">
-    <img src="https://img.shields.io/badge/Portfolio-samrat--adhikari.com.np-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/samratadhikari/">
-    <img src="https://img.shields.io/badge/LinkedIn-samratadhikari-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://www.behance.net/samratadhikari5">
-    <img src="https://img.shields.io/badge/Behance-samratadhikari5-1769FF?style=for-the-badge&logo=behance&logoColor=white" />
-  </a>
-  <a href="mailto:samrat101sa@gmail.com">
-    <img src="https://img.shields.io/badge/Email-samrat101sa-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+  <!-- Social & Live Visitor Badges -->
+  <p align="center">
+    <a href="https://samrat-adhikari.com.np/">
+      <img src="https://img.shields.io/badge/Portfolio-samrat--adhikari.com.np-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" />
+    </a>
+    <a href="https://www.linkedin.com/in/samratadhikari/">
+      <img src="https://img.shields.io/badge/LinkedIn-samratadhikari-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    </a>
+    <a href="https://www.behance.net/samratadhikari5">
+      <img src="https://img.shields.io/badge/Behance-samratadhikari5-1769FF?style=for-the-badge&logo=behance&logoColor=white" />
+    </a>
+    <a href="mailto:samrat101sa@gmail.com">
+      <img src="https://img.shields.io/badge/Email-samrat101sa-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+    </a>
+    <img src="https://komarev.com/ghpvc/?username=samratsa13&label=PROFILE%20VIEWS&color=6366f1&style=for-the-badge" alt="Profile Views" />
+  </p>
 
 </div>
 
 ---
 
-### About Me
-- Based in **Bharatpur, Nepal** — crafting full-stack web applications and clean visual interfaces.
-- Currently scaling backend & modern JS workflows (**PHP, MySQL, JavaScript, Node.js, Express.js, MongoDB**).
-- Blending engineering with visual design (**Photoshop, Illustrator, UI/UX**).
-- Status: `👽 I may be slow to respond.`
-
-### Tech Stack
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,nodejs,express,mongodb,git,github,vscode,ps,ai&perline=7" />
-</p>
-
-### Featured Projects
-| Project | Stack | Highlights |
-| :--- | :--- | :--- |
-| **[Trip_Nest](https://github.com/samratsa13/Trip_Nest)** | PHP, Web | Tourism activity & hotel booking flow with payment integration |
-| **[Adventure-Nepal](https://github.com/samratsa13/Adventure-Nepal)** | PHP, MySQL, JS | Auth, activity discovery, and booking workflow |
-| **[Sasto-Deal](https://github.com/samratsa13/Sasto-Deal)** | PHP, HTML/CSS | Automotive e-commerce catalog with brand & model filtering |
-| **[BBMS](https://github.com/samratsa13/BBMS)** | JavaScript | Management system built with interactive client logic |
-| **[Portfolio](https://github.com/samratsa13/Portfolio)** | HTML, CSS, JS | Personal showcase site paired with `samrat-adhikari.com.np` |
-
-### GitHub Activity & Animations
+<!-- Animated Section Header: About -->
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=samratsa13&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=samratsa13&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2500&pause=2200&color=A855F7&center=true&vCenter=true&width=450&height=36&lines=%2F%2F+01.+WHOAMI+%E2%80%94+DEVELOPER+PROFILE" alt="Developer Profile" />
 </div>
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=samratsa13&layout=compact&theme=tokyonight&hide_border=true" />
-</div>
-
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samratsa13/samratsa13/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samratsa13/samratsa13/output/github-contribution-grid-snake.svg" />
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/samratsa13/samratsa13/output/github-contribution-grid-snake.svg" />
-</picture>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:0ea5e9,100:0f172a&height=110&section=footer" width="100%" />
+```javascript
+const samrat = {
+  username: "samratsa13",
+  location: "Bharatpur, Nepal 🇳🇵",
+  roles: ["Full-Stack Web Developer", "UI/UX & Graphic Designer"],
+  coreStack: {
+    frontend: ["HTML5", "CSS3", "JavaScript"],
+    backend: ["PHP", "Node.js", "Express.js"],
+    database: ["MySQL", "PostgreSQL", "MongoDB"],
+    design: ["Adobe Photoshop", "Adobe Illustrator", "UI Systems"]
+  },
+  currentlyFocusedOn: "Scalable full-stack apps & clean glassmorphism UI",
+  status: "👽 I may be slow to respond — probably shipping code",
+  mantra: "Code. Learn. Repeat. 💻"
+};
