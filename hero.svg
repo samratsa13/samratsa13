@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" fill="none">
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="898" height="298" rx="18" />
+    </clipPath>
+
+    <clipPath id="termClip">
+      <rect x="485" y="34" width="375" height="232" rx="12" />
+    </clipPath>
+
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-width="0.7" stroke-opacity="0.45" />
+    </pattern>
+
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#1e293b" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.55" />
+    </linearGradient>
+
+    <linearGradient id="beamGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="1" />
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="nameGrad" x1="-100%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f8fafc" />
+      <stop offset="35%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#a855f7" />
+      <stop offset="65%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#f8fafc" />
+      <animate attributeName="x1" values="-100%;100%" dur="5s" repeatCount="indefinite" />
+      <animate attributeName="x2" values="100%;300%" dur="5s" repeatCount="indefinite" />
+    </linearGradient>
+
+    <radialGradient id="orbCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.26" />
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="orbPurple" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </linearGradient>
+
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: "JetBrains Mono", "Fira Code", "SF Mono", ui-monospace, Menlo, Consolas, monospace; }
+
+      @keyframes floatA {
+        0%, 100% { transform: translate(0px, 0px); }
+        50% { transform: translate(28px, 16px); }
+      }
+      @keyframes floatB {
+        0%, 100% { transform: translate(0px, 0px); }
+        50% { transform: translate(-24px, -18px); }
+      }
+      @keyframes beamSlide {
+        0% { transform: translateX(-260px); }
+        100% { transform: translateX(960px); }
+      }
+      @keyframes ping {
+        0% { r: 4; opacity: 0.9; }
+        100% { r: 11; opacity: 0; }
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes scan {
+        0% { transform: translateY(-40px); }
+        100% { transform: translateY(240px); }
+      }
+      @keyframes pillPulse {
+        0%, 100% { stroke-opacity: 0.5; }
+        50% { stroke-opacity: 1; }
+      }
+
+      .orb-a { animation: floatA 9s ease-in-out infinite; }
+      .orb-b { animation: floatB 11s ease-in-out infinite; }
+      .beam { animation: beamSlide 4.5s linear infinite; }
+      .ping-ring { animation: ping 2s cubic-bezier(0, 0, 0.2, 1) infinite; }
+      .cursor { animation: blink 1s step-end infinite; }
+      .scanline { animation: scan 5.5s linear infinite; }
+      .pill { animation: pillPulse 4s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  
+  <g clip-path="url(#cardClip)">
+    <rect width="900" height="300" fill="#090d16" />
+    <rect width="900" height="300" fill="url(#grid)" />
+
+    
+    <circle class="orb-a" cx="150" cy="60" r="180" fill="url(#orbCyan)" />
+    <circle class="orb-b" cx="760" cy="255" r="200" fill="url(#orbPurple)" />
+
+    
+    <rect class="beam" x="0" y="0" width="240" height="3" fill="url(#beamGrad)" />
+  </g>
+
+  
+  <rect x="1" y="1" width="898" height="298" rx="18" stroke="url(#borderGrad)" stroke-width="1.5" />
+
+  
+  <g>
+    
+    <rect x="44" y="42" width="248" height="28" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
+    <circle class="ping-ring" cx="62" cy="56" r="4" fill="#22c55e" />
+    <circle cx="62" cy="56" r="3.8" fill="#22c55e" />
+    <text x="76" y="60" class="mono" font-size="11" fill="#94a3b8" letter-spacing="0.6">BHARATPUR, NP · ONLINE</text>
+
+    
+    <text x="44" y="128" class="sans" font-size="44" font-weight="800" fill="url(#nameGrad)" letter-spacing="-0.8">Samrat Adhikari</text>
+
+    
+    <text x="44" y="160" class="sans" font-size="16" font-weight="500" fill="#cbd5e1">
+      Full-Stack Developer<tspan fill="#38bdf8">  //  </tspan>UI &amp; Graphic Designer
+    </text>
+
+    
+    <text x="44" y="190" class="mono" font-size="12.5" fill="#64748b">
+      Building fast web apps &amp; clean visual systems.
+    </text>
+
+    
+    <g transform="translate(44, 218)">
+      <rect class="pill" x="0" y="0" width="68" height="28" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="0.9" />
+      <circle cx="15" cy="14" r="3.5" fill="#818cf8" />
+      <text x="26" y="18" class="mono" font-size="11.5" fill="#e2e8f0">PHP</text>
+
+      <rect class="pill" x="78" y="0" width="110" height="28" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="0.9" />
+      <circle cx="93" cy="14" r="3.5" fill="#38bdf8" />
+      <text x="104" y="18" class="mono" font-size="11.5" fill="#e2e8f0">JavaScript</text>
+
+      <rect class="pill" x="198" y="0" width="90" height="28" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="0.9" />
+      <circle cx="213" cy="14" r="3.5" fill="#22c55e" />
+      <text x="224" y="18" class="mono" font-size="11.5" fill="#e2e8f0">Node.js</text>
+
+      <rect class="pill" x="298" y="0" width="80" height="28" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="0.9" />
+      <circle cx="313" cy="14" r="3.5" fill="#c084fc" />
+      <text x="324" y="18" class="mono" font-size="11.5" fill="#e2e8f0">UI/UX</text>
+    </g>
+  </g>
+
+  
+  <g>
+    <rect x="485" y="34" width="375" height="232" rx="12" fill="#0d1321" fill-opacity="0.94" stroke="#1e293b" stroke-width="1.2" />
+
+    
+    <g clip-path="url(#termClip)">
+      <rect class="scanline" x="485" y="34" width="375" height="44" fill="url(#scanGrad)" />
+    </g>
+
+    
+    <line x1="485" y1="66" x2="860" y2="66" stroke="#1e293b" stroke-width="1" />
+    <circle cx="505" cy="50" r="4.8" fill="#ef4444" />
+    <circle cx="522" cy="50" r="4.8" fill="#f59e0b" />
+    <circle cx="539" cy="50" r="4.8" fill="#22c55e" />
+    <text x="672" y="54" class="mono" font-size="11" fill="#64748b" text-anchor="middle">samrat.dev — zsh</text>
+
+    
+    <text x="505" y="96" class="mono" font-size="12.2">
+      <tspan fill="#c084fc">const</tspan> <tspan fill="#38bdf8">dev</tspan> <tspan fill="#94a3b8">=</tspan> <tspan fill="#e2e8f0">{</tspan>
+    </text>
+    <text x="505" y="120" class="mono" font-size="12.2">
+      <tspan fill="#7dd3fc">  handle</tspan><tspan fill="#94a3b8">:</tspan> <tspan fill="#4ade80">"@samratsa13"</tspan><tspan fill="#94a3b8">,</tspan>
+    </text>
+    <text x="505" y="144" class="mono" font-size="12.2">
+      <tspan fill="#7dd3fc">  stack</tspan><tspan fill="#94a3b8">:</tspan>  <tspan fill="#e2e8f0">[</tspan><tspan fill="#fbbf24">"PHP"</tspan><tspan fill="#94a3b8">,</tspan> <tspan fill="#fbbf24">"JS"</tspan><tspan fill="#94a3b8">,</tspan> <tspan fill="#fbbf24">"SQL"</tspan><tspan fill="#e2e8f0">]</tspan><tspan fill="#94a3b8">,</tspan>
+    </text>
+    <text x="505" y="168" class="mono" font-size="12.2">
+      <tspan fill="#7dd3fc">  design</tspan><tspan fill="#94a3b8">:</tspan> <tspan fill="#e2e8f0">[</tspan><tspan fill="#fbbf24">"PS"</tspan><tspan fill="#94a3b8">,</tspan> <tspan fill="#fbbf24">"AI"</tspan><tspan fill="#94a3b8">,</tspan> <tspan fill="#fbbf24">"UI"</tspan><tspan fill="#e2e8f0">]</tspan><tspan fill="#94a3b8">,</tspan>
+    </text>
+    <text x="505" y="192" class="mono" font-size="12.2">
+      <tspan fill="#7dd3fc">  ships</tspan><tspan fill="#94a3b8">:</tspan>  <tspan fill="#4ade80">"Trip_Nest · Sasto-Deal"</tspan>
+    </text>
+    <text x="505" y="216" class="mono" font-size="12.2" fill="#e2e8f0">};</text>
+
+    
+    <text x="505" y="246" class="mono" font-size="12.2">
+      <tspan fill="#22c55e">❯</tspan> <tspan fill="#94a3b8">code --ship --repeat</tspan>
+    </text>
+    <rect class="cursor" x="676" y="234" width="7.5" height="14" rx="1.5" fill="#38bdf8" />
+  </g>
+</svg>
